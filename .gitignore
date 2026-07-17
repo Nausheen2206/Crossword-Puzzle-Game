@@ -1,0 +1,21 @@
+# Code::Blocks files
+bin/
+obj/
+*.depend
+*.layout
+
+# Compiled executables
+*.exe
+*.out
+*.o
+*.obj
+
+# Debug files
+*.gch
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db

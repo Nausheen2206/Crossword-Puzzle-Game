@@ -1,0 +1,5 @@
+5 egg 0 4 D Comes from a chicken
+4 pea 1 3 D Small green vegetable
+3 lemon 4 0 A A sour fruit
+2 pear 0 1 D A green fruit
+1 apple 0 0 A A red fruit
