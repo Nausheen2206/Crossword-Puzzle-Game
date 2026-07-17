@@ -179,7 +179,7 @@ void playGame() {
             printf("Enter clue number for hint: ");
             scanf("%d", &clueInput);
             NODEPTR hintWord = getFromHashTable(clueInput);
-            if (hintWord) {00
+            if (hintWord) {
                 printf("Hint: First letter is '%c'\n", hintWord->word[0]);
             } else {
                 printf("Invalid clue number.\n");
@@ -240,7 +240,7 @@ int main() {
 
     initializeGrid();
     loadPuzzleFromFile("puzzle.txt");
-    displayG+rid();
+    displayGrid();
 
     start = time(NULL);
     playGame();
